@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeyondTheWings Tips | Professional Horse Racing Tips - UK & Ireland</title>
+    <meta name="description" content="Horse racing tips from a punter with 10+ years of profitable betting. Full transparency, every tip tracked. UK & Ireland coverage.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">&#127943;</span>
+                <span class="logo-text">BeyondTheWings Tips</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#results">Results</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <a href="#pricing" class="btn btn-primary nav-cta">Join Now</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="hero-bg.mov" type="video/mp4">
+        </video>
+        <div class="hero-video-overlay"></div>
+        <div class="container hero-content">
+            <h1>From the Yard to Your Pocket.<br><span class="text-gold">Backed by Experience.</span></h1>
+            <p class="hero-subtitle">We own horses, we know the industry, and we've spent over a decade building an edge in UK and Irish racing. BeyondTheWings Tips gives you access to that expertise &mdash; professionally managed selections with full transparency on every result.</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">10+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">UK & IRE</span>
+                    <span class="stat-label">Full Coverage</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Transparent</span>
+                </div>
+            </div>
+            <div class="hero-actions">
+                <a href="#pricing" class="btn btn-primary btn-lg">Join the Launch <span class="btn-arrow">&rarr;</span></a>
+                <a href="#results" class="btn btn-outline btn-lg">View Live Results</a>
+            </div>
+            <p class="hero-disclaimer">All tips recorded before the off. Past results do not guarantee future performance.</p>
+        </div>
+    </header>
+
+    <!-- Recent Winners Ticker -->
+    <section class="winners-ticker">
+        <div class="ticker-track">
+            <div class="ticker-content">
+                <div class="ticker-item winner">
+                    <span class="ticker-badge">&#9989; Winner</span>
+                    <span class="ticker-horse">Jeffreys Cross</span>
+                    <span class="ticker-detail">Newbury &middot; 9/2</span>
+                </div>
+                <div class="ticker-item winner">
+                    <span class="ticker-badge">&#9989; Winner</span>
+                    <span class="ticker-horse">Havaila</span>
+                    <span class="ticker-detail">Newbury &middot; 10/3</span>
+                </div>
+                <div class="ticker-item">
+                    <span class="ticker-badge" style="color: var(--color-text-subtle);">&#10060; Lose</span>
+                    <span class="ticker-horse">Storm Eric</span>
+                    <span class="ticker-detail">Dundalk &middot; 5/1</span>
+                </div>
+                <!-- Duplicated for seamless loop -->
+                <div class="ticker-item winner">
+                    <span class="ticker-badge">&#9989; Winner</span>
+                    <span class="ticker-horse">Jeffreys Cross</span>
+                    <span class="ticker-detail">Newbury &middot; 9/2</span>
+                </div>
+                <div class="ticker-item winner">
+                    <span class="ticker-badge">&#9989; Winner</span>
+                    <span class="ticker-horse">Havaila</span>
+                    <span class="ticker-detail">Newbury &middot; 10/3</span>
+                </div>
+                <div class="ticker-item">
+                    <span class="ticker-badge" style="color: var(--color-text-subtle);">&#10060; Lose</span>
+                    <span class="ticker-horse">Storm Eric</span>
+                    <span class="ticker-detail">Dundalk &middot; 5/1</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Results Section -->
+    <section class="section bet-log" id="results">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Live Results</span>
+                <h2>2026 Results &mdash; Every Tip Tracked</h2>
+                <p>Complete transparency from day one. Every selection recorded before the off &mdash; wins and losses, nothing hidden.</p>
+            </div>
+
+            <!-- Dashboard Stats -->
+            <div class="dashboard-stats">
+                <div class="dash-stat">
+                    <span class="dash-stat-value" id="dashBets">3</span>
+                    <span class="dash-stat-label">Total Bets</span>
+                </div>
+                <div class="dash-stat">
+                    <span class="dash-stat-value" id="dashStaked">4.50pts</span>
+                    <span class="dash-stat-label">Total Staked</span>
+                </div>
+                <div class="dash-stat">
+                    <span class="dash-stat-value accent" id="dashPL">+11.57pts</span>
+                    <span class="dash-stat-label">Net P&amp;L</span>
+                </div>
+                <div class="dash-stat">
+                    <span class="dash-stat-value accent" id="dashROI">257.0%</span>
+                    <span class="dash-stat-label">ROI</span>
+                </div>
+                <div class="dash-stat">
+                    <span class="dash-stat-value" id="dashStrike">66.7%</span>
+                    <span class="dash-stat-label">Strike Rate</span>
+                </div>
+                <div class="dash-stat">
+                    <span class="dash-stat-value" id="dashAvgOdds">5.28x</span>
+                    <span class="dash-stat-label">Avg Win Odds</span>
+                </div>
+            </div>
+
+            <div class="results-note">
+                <p>All results recorded at advised odds before the off. Stakes in points. EW bets calculated at 1/5 place odds. Results update as new tips are added.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Why OTB -->
+    <section class="section features" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Why BeyondTheWings Tips</span>
+                <h2>A Decade of Doing This Profitably</h2>
+                <p>We've spent 10+ years studying form, building systems, and profiting from UK and Irish racing. Now we're making those selections available to you.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-wrap"><div class="feature-icon">&#128202;</div></div>
+                    <h3>Data-Driven Analysis</h3>
+                    <p>Every selection is backed by thorough form study, course analysis, going preferences, and trainer/jockey trends across UK and Irish racing.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrap"><div class="feature-icon">&#9201;</div></div>
+                    <h3>Early Prices</h3>
+                    <p>Tips sent with enough time for you to get the best available odds. We highlight when early prices offer standout value.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrap"><div class="feature-icon">&#128176;</div></div>
+                    <h3>Value-First Approach</h3>
+                    <p>We don't chase short-priced favourites. Every tip must represent genuine value against the market to make the cut.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrap"><div class="feature-icon">&#128241;</div></div>
+                    <h3>Instant Notifications</h3>
+                    <p>Telegram and email alerts mean you never miss a selection. Get tips wherever you are, with plenty of time to act.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrap"><div class="feature-icon">&#127470;&#127466;</div></div>
+                    <h3>UK & Ireland Coverage</h3>
+                    <p>From Cheltenham to Leopardstown, Ascot to the Curragh. We cover Flat and National Hunt racing year-round.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrap"><div class="feature-icon">&#128274;</div></div>
+                    <h3>Full Transparency</h3>
+                    <p>Every tip is time-stamped and recorded from day one. No selective results, no hidden losing runs. You see everything we do.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Getting Started</span>
+                <h2>How It Works</h2>
+                <p>Simple, straightforward, and built around your schedule.</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Subscribe</h3>
+                    <p>Choose a plan that suits you. Get instant access to our tips channel and members area.</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Receive Tips</h3>
+                    <p>Get selections delivered straight to your phone via email or Telegram. Typically sent the evening before or morning of racing.</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Place Your Bets</h3>
+                    <p>Follow our clear staking advice at the recommended odds. We cover all major UK and Irish meetings.</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3>Track Results</h3>
+                    <p>Every tip is recorded and results updated in real time. Full transparency &mdash; you can verify every selection.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Launch Pricing</span>
+                <h2>Get In Early</h2>
+                <p>Introductory pricing for early members. All plans include full access to every tip and feature.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="price-card">
+                    <div class="price-name">Monthly</div>
+                    <div class="price-amount">&pound;14.99<span>/month</span></div>
+                    <ul class="price-features">
+                        <li>All daily selections</li>
+                        <li>Telegram & email alerts</li>
+                        <li>Full results transparency</li>
+                        <li>Cancel anytime</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-block">Get Started</a>
+                </div>
+                <div class="price-card featured">
+                    <div class="price-badge">Best Value</div>
+                    <div class="price-name">Quarterly</div>
+                    <div class="price-amount">&pound;35<span>/3 months</span></div>
+                    <div class="price-savings">Save 22% vs monthly</div>
+                    <ul class="price-features">
+                        <li>All daily selections</li>
+                        <li>Telegram & email alerts</li>
+                        <li>Full results transparency</li>
+                        <li>Cancel anytime</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-block">Get Started <span class="btn-arrow">&rarr;</span></a>
+                </div>
+                <div class="price-card">
+                    <div class="price-name">Annual</div>
+                    <div class="price-amount">&pound;100<span>/year</span></div>
+                    <div class="price-savings">Save 44% vs monthly</div>
+                    <ul class="price-features">
+                        <li>All daily selections</li>
+                        <li>Telegram & email alerts</li>
+                        <li>Full results transparency</li>
+                        <li>Cancel anytime</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-block">Get Started</a>
+                </div>
+            </div>
+            <div class="pricing-guarantee">
+                <span class="guarantee-icon">&#128737;</span>
+                <p><strong>30-Day Money-Back Guarantee.</strong> Not satisfied? Get a full refund, no questions asked.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq" id="faq">
+        <div class="container container-narrow">
+            <div class="section-header">
+                <span class="section-tag">FAQ</span>
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        This is a new service &mdash; why should I trust it?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We understand trust is earned. That's why every single tip is time-stamped and recorded publicly from day one &mdash; wins and losses. We don't hide anything. Our live results dashboard updates in real time so you can verify our record yourself. We also offer a 30-day money-back guarantee.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How are tips delivered?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Tips are sent via our Telegram channel and email. You'll receive notifications so you never miss a selection. Tips are typically sent the evening before racing or by 9am on the day.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What type of racing do you cover?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We cover both Flat and National Hunt racing across all major UK and Irish courses. This includes daily cards, weekend features, and all the major festivals &mdash; Cheltenham, Aintree, Royal Ascot, Punchestown, Galway, and more.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How many tips per day?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>On average, we send 1-3 selections per day. This varies depending on the quality of the cards. We never tip for the sake of it &mdash; if there's no value, there are no tips. During major festivals, you may receive more.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What staking plan do you recommend?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We advise level stakes of 1 point per selection unless otherwise stated. We occasionally advise higher-confidence plays at 1.5 or 2 points. We recommend your point size be 1-2% of your total betting bank.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Can I cancel my subscription?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely. All plans can be cancelled at any time with no fuss. Monthly subscribers can cancel before their next billing date. We also offer a 30-day money-back guarantee if you're not satisfied.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Get in at the Start</h2>
+                <p>Be one of the first members. Lock in launch pricing and follow every tip from day one with full transparency.</p>
+                <a href="#pricing" class="btn btn-primary btn-lg">Start Your Membership <span class="btn-arrow">&rarr;</span></a>
+                <p class="cta-note">30-day money-back guarantee &middot; Cancel anytime</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo footer-logo">
+                        <span class="logo-icon">&#127943;</span>
+                        <span class="logo-text">BeyondTheWings Tips</span>
+                    </div>
+                    <p>Professional horse racing tips across UK and Irish racing. 10+ years of profitable punting, now available as a subscription service.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#results">Results</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="refund.html">Refund Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:info@beyondthewings.com">info@beyondthewings.com</a></li>
+                        <li><a href="#">Telegram Channel</a></li>
+                        <li><a href="https://x.com/BeyondTheWings2" target="_blank" rel="noopener">Twitter / X</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 BeyondTheWings Tips. All rights reserved.</p>
+                <p class="responsible-gambling">Please gamble responsibly. Over 18s only. If you feel you may have a problem with gambling, visit <a href="https://www.begambleaware.org" target="_blank" rel="noopener">BeGambleAware.org</a> or call the National Gambling Helpline on 0808 8020 133.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
